@@ -77,6 +77,12 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
     .workarounds/fix.sh 
     ```
 
+1. Shorten the time it takes to reload and rerun after code changes : 
+
+    ```
+    echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p
+    ```
+
 1. Now you can run Meteor and explore : 
 
     ```
@@ -106,12 +112,6 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
 1.  : 
 
     ```
-
-    ```
-
-1.  : 
-
-    ```
-
+    
     ```
 
