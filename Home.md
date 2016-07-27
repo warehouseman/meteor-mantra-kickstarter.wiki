@@ -49,24 +49,37 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
 1. Run the script to set up for development and testing (installs Java, NodeJS, Chimp, Meteor and the project's NodeJS package dependencies) : 
 
     ```
-    
+    .e2e_tests/chimp-install.sh
     ```
 
-1.  : 
+1. Prepare your `settings.json` : 
 
     ```
-    
+    cp settings.json.example settings.json
+    nano settings.json
+    ```
+    You'll need to go [get your Mailgun API key.](https://mailgun.com/app/dashboard) then correct these settings : 
+    ```
+    >   "HOST_URI": "localhost:3000",
+    >   "MAILGUN_DOMAIN": "yourhost.yourpublic.work",
+    >   "MAILGUN_KEY": "(As if I'm gonna to leave THAT lying around.)  A valid key has 36 characters and begins with 'key-'.",
+    ```
+  
+1. Run Meteor for the first time to get everything in place : 
+
+    ```
+    meteor --settings=settings.json
     ```
 
-1.  : 
+1. Terminate Meteor with &lt;ctrl-c> and then run the following script to get rid of all those spurious missing dependencies from the Mailgun transport package : 
 
     ```
-    
+    .workarounds/fix.sh 
     ```
 
-1.  : 
+1. Now you can run Meteor and explore : 
 
     ```
-    
+    meteor --settings=settings.json
     ```
 
