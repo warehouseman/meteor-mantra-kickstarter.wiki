@@ -92,14 +92,15 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
 1. Open a **new** terminal window and run unit-tests : 
 
     ```
-    cd projects/meteor-mantra-kickstarter/
+    cd ~/projects/meteor-mantra-kickstarter/
     npm test
     ```
 
 1. Open another terminal window and run acceptance tests : 
 
     ```
-    cd projects/meteor-mantra-kickstarter/
+    source ~/.profile # if you have not logged out since running '.e2e_tests/chimp-install.sh'
+    cd ~/projects/meteor-mantra-kickstarter/
     npm run acceptance
     ```
 
