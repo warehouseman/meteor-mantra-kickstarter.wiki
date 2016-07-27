@@ -65,6 +65,8 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
     >   "MAILGUN_DOMAIN": "yourhost.yourpublic.work",
     >   "MAILGUN_KEY": "(As if I'm gonna to leave THAT lying around.)  A valid key has 36 characters and begins with 'key-'.",
     ```
+
+    * Note : If you don't care whether password reset works, you don't need Mailgun.  In that case, you can use this as your API key ...  ```key-dead0dead0dead0dead0dead0dead000```.
   
 1. Run Meteor for the first time to get everything in place : 
 
@@ -75,7 +77,9 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
 1. Terminate Meteor with &lt;ctrl-c> and then run the following script to get rid of all those spurious missing dependencies from the Mailgun transport package : 
 
     ```
-    .workarounds/fix.sh 
+    .workarounds/fix.sh
+    # alternatively you could run
+    # npm run workarounds
     ```
 
 1. Shorten the time it takes to reload and rerun after code changes : 
@@ -105,15 +109,37 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
     npm run acceptance
     ```
 
-1.  : 
+### Other Notes
 
-    ```
+For my own use, I set up at least 4 terminal windows with these commands ready to run :
 
-    ```
+*Term 1*
 
-1.  : 
+```
+cd projects/meteor-mantra-kickstarter/
+meteor --settings=settings.json
+```
 
-    ```
-    
-    ```
+*Term 2*
+```
+cd projects/meteor-mantra-kickstarter/
+npm run acceptance
+```
 
+*Term 3*
+```
+cd projects/meteor-mantra-kickstarter/
+meteor mongo
+# then
+ db.users.findOne({ "emails.address" : "member@example.com" });
+ db.getCollection("_colors").find({});
+```
+
+*Term 4*
+```
+cd projects/meteor-mantra-kickstarter/
+grep -R --exclude=\*.{css,txt,min.js} --exclude-dir={.git,.meteor,node_modules} "key" -A 1
+```
+
+I tend to use the above commands daily.
+To get quickly ready to work, I open this file, open the four terminal windows and cut and paste into them.
