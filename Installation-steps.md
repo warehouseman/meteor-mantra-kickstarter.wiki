@@ -73,6 +73,8 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
     ```
     meteor --settings=settings.json
     ```
+    We should find our app running at [http://localhost:3000](http://localhost:3000)
+
 
 1. Terminate Meteor with &lt;ctrl-c> and then run the following script to get rid of all those spurious missing dependencies from the Mailgun transport package : 
 
@@ -88,18 +90,19 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
     echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p
     ```
 
-1. Now you can run Meteor and explore : 
+1. Now we can run Meteor and explore at [http://localhost:3000](http://localhost:3000) : 
 
     ```
     meteor --settings=settings.json
     ```
 
-1. Open a **new** terminal window and run unit-tests : 
+1. Open a **new** terminal window to run linting and unit-tests : 
 
     ```
     cd ~/projects/meteor-mantra-kickstarter/
     npm test
     ```
+    A goodly portion of the client side is fully tested using the familiar tools Mocha, Chai and Sinon.
 
 1. Open another terminal window and run acceptance tests : 
 
@@ -108,38 +111,43 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
     cd ~/projects/meteor-mantra-kickstarter/
     npm run acceptance
     ```
+1. See the `scripts` section of `package.json` for details of other testing and setup commands.
+
 
 ### Other Notes
 
-For my own use, I set up at least 4 terminal windows with these commands ready to run :
+For my own use, I keep open at least 4 terminal windows, with these commands, ready to run :
 
-*Term 1*
+1. For running Meteor
 
-```
-cd projects/meteor-mantra-kickstarter/
-meteor --settings=settings.json
-```
+    ```
+    cd projects/meteor-mantra-kickstarter/
+    meteor --settings=settings.json
+    ```
 
-*Term 2*
-```
-cd projects/meteor-mantra-kickstarter/
-npm run acceptance
-```
+2. For running acceptance tests
 
-*Term 3*
-```
-cd projects/meteor-mantra-kickstarter/
-meteor mongo
-# then
- db.users.findOne({ "emails.address" : "member@example.com" });
- db.getCollection("_colors").find({});
-```
+    ```
+    cd projects/meteor-mantra-kickstarter/
+    npm run acceptance
+    ```
 
-*Term 4*
-```
-cd projects/meteor-mantra-kickstarter/
-grep -R --exclude=\*.{css,txt,min.js} --exclude-dir={.git,.meteor,node_modules} "key" -A 1
-```
+3. For checking changes in the database
+
+    ```
+    cd projects/meteor-mantra-kickstarter/
+    meteor mongo
+    # then
+     db.users.findOne({ "emails.address" : "member@example.com" });
+     db.getCollection("_colors").find({});
+    ```
+
+4. For searching for keywords in the code
+
+    ```
+    cd projects/meteor-mantra-kickstarter/
+    grep -R --exclude=\*.{css,txt,min.js} --exclude-dir={.git,.meteor,node_modules} "key" -A 1
+    ```
 
 I tend to use the above commands daily.
 To get quickly ready to work, I open this file, open the four terminal windows and cut and paste into them.
