@@ -44,6 +44,7 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
 
     ```
     git checkout v0.2.1
+    git branch # verify being on v0.2.1
     ```
 
 1. Run the script to set up for development and testing (installs Java, NodeJS, Chimp, Meteor and the project's NodeJS package dependencies) : 
@@ -99,7 +100,7 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
 1. Open another terminal window and run acceptance tests : 
 
     ```
-    source ~/.profile # if you have not logged out since running '.e2e_tests/chimp-install.sh'
+    source ~/.profile # if you have not yet logged out since running '.e2e_tests/chimp-install.sh'
     cd ~/projects/meteor-mantra-kickstarter/
     npm run acceptance
     ```
