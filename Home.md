@@ -2,7 +2,7 @@ These are the steps I take to set up Meteor Mantra Kickstarter in a virtual mach
 
 If you are in a disposable virtual machine with a recent fresh Ubuntu installation, you can follow more or less blindly. **Please, do NOT do this in a machine that has stuff you care about!**
 
-1.  Pull in my GitHub SSH credentials from sister VM.
+1.  Pull in GitHub SSH credentials from sister VM.
 
     ```
     scp -r 192.168.122.xxx:/home/you/.ssh .
@@ -52,7 +52,7 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
     .e2e_tests/chimp-install.sh
     ```
 
-1. Prepare your `settings.json` : 
+1. Prepare our `settings.json` : 
 
     ```
     cp settings.json.example settings.json
@@ -81,5 +81,37 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
 
     ```
     meteor --settings=settings.json
+    ```
+
+1. Open a **new** terminal window and run unit-tests : 
+
+    ```
+    cd projects/meteor-mantra-kickstarter/
+    npm test
+    ```
+
+1. Open another terminal window and run acceptance tests : 
+
+    ```
+    cd projects/meteor-mantra-kickstarter/
+    npm run acceptance
+    ```
+
+1.  : 
+
+    ```
+
+    ```
+
+1.  : 
+
+    ```
+
+    ```
+
+1.  : 
+
+    ```
+
     ```
 
