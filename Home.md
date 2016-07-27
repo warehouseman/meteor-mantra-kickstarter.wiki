@@ -1,5 +1,7 @@
 These are the steps I take to set up Meteor Mantra Kickstarter in a virtual machine running Xubuntu Xenial.
 
+If you are in a disposable virtual machine with a recent fresh Ubuntu installation, you can follow more or less blindly. **Please, do NOT do this in a machine that has stuff you care about!**
+
 1.  Pull in my GitHub SSH credentials from sister VM.
 
     ```
@@ -12,9 +14,6 @@ These are the steps I take to set up Meteor Mantra Kickstarter in a virtual mach
     sudo apt-get -y update && sudo apt-get -y upgrade && sudo apt-get -y dist-upgrade && sudo apt-get -y clean && sudo apt-get -y autoremove;
     #
     sudo apt-get install -y git curl
-    #
-    curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
-    sudo apt-get install -y nodejs
     ```
 
 1.  Install and Configure git : 
@@ -47,7 +46,7 @@ These are the steps I take to set up Meteor Mantra Kickstarter in a virtual mach
     git checkout v0.2.1
     ```
 
-1.  : 
+1. Run the script to set up for development and testing (installs Java, NodeJS, Chimp, Meteor and the project's NodeJS package dependencies) : 
 
     ```
     
