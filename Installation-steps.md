@@ -79,9 +79,7 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
 1. Terminate Meteor with &lt;ctrl-c> and then run the following script to get rid of all those spurious missing dependencies from the Mailgun transport package : 
 
     ```
-    .workarounds/fix.sh
-    # alternatively you could run
-    # npm run workarounds
+    npm run workarounds
     ```
 
 1. Shorten the time it takes to reload and rerun after code changes : 
