@@ -43,8 +43,8 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
 1. Switch over to our branch : 
 
     ```
-    git checkout v0.2.1
-    git branch # verify being on v0.2.1
+    git checkout trunk
+    git branch # verify being on trunk
     ```
 
 1. Run the script to set up for development and testing (installs Java, NodeJS, Chimp, Meteor and the project's NodeJS package dependencies) : 
@@ -76,7 +76,7 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
     We should find our app running at [http://localhost:3000](http://localhost:3000)
 
 
-1. Terminate Meteor with &lt;ctrl-c> and then run the following script to get rid of all those spurious missing dependencies from the Mailgun transport package : 
+1. (This seems to be unecessary now) Terminate Meteor with &lt;ctrl-c> and then run the following script to get rid of all those spurious missing dependencies from the Mailgun transport package : 
 
     ```
     npm run workarounds
