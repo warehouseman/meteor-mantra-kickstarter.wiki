@@ -5,15 +5,15 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
 1.  Pull in GitHub SSH credentials from sister VM.
 
     ```
+    pushd ~/.ssh
     scp -r 192.168.122.xxx:/home/you/.ssh .
+    popd
     ```
 
 1.  Ensure dependencies are clean and up-to-date : 
 
     ```
     sudo apt-get -y update && sudo apt-get -y upgrade && sudo apt-get -y dist-upgrade && sudo apt-get -y clean && sudo apt-get -y autoremove;
-    #
-    sudo apt-get install -y git curl
     ```
 
 1.  Install and Configure git : 
@@ -59,11 +59,13 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
     cp settings.json.example settings.json
     nano settings.json
     ```
-    You'll need to go [get your Mailgun API key.](https://mailgun.com/app/dashboard) then correct these settings : 
+    You'll need to go [get your Mailgun API key.](https://mailgun.com/app/dashboard) and [your Loggly domain token](https://www.loggly.com/),  then correct these settings : 
     ```
     >   "HOST_URI": "localhost:3000",
     >   "MAILGUN_DOMAIN": "yourhost.yourpublic.work",
     >   "MAILGUN_KEY": "(As if I'm gonna to leave THAT lying around.)  A valid key has 36 characters and begins with 'key-'.",
+    >   "LOGGLY_SUBDOMAIN": "yourwork",
+    >   "LOGGLY_TOKEN": " ( not this either ) ",
     ```
 
     * Note : If you don't care whether password reset works, you don't need Mailgun.  In that case, you can use this as your API key ...  ```key-dead0dead0dead0dead0dead0dead000```.
@@ -76,7 +78,7 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
     We should find our app running at [http://localhost:3000](http://localhost:3000)
 
 
-1. (This seems to be unecessary now) Terminate Meteor with &lt;ctrl-c> and then run the following script to get rid of all those spurious missing dependencies from the Mailgun transport package : 
+1. (This does not seem to be necessary anymore) Terminate Meteor with &lt;ctrl-c> and then run the following script to get rid of all those spurious missing dependencies from the Mailgun transport package : 
 
     ```
     npm run workarounds
@@ -93,6 +95,7 @@ If you are in a disposable virtual machine with a recent fresh Ubuntu installati
     ```
     meteor --settings=settings.json
     ```
+    (The first time through, you may see it terminate with the message `killed`.  Just run it again.)
 
 1. Open a **new** terminal window to run linting and unit-tests : 
 
