@@ -28,23 +28,23 @@ Please make sure you read [Mantra Specification](https://kadirahq.github.io/mant
 * bootstrap theme module based on [Flatly](https://bootswatch.com/flatly/) with a configuration file, you can replace it or remove if you have other requirements
 
 
-![screen homepage](https://github.com/warehouseman/meteor-mantra-kickstarter/blob/trunk/public/screens/homepage.png)
+![screen homepage](https://github.com/warehouseman/meteor-mantra-kickstarter/blob/trunk/https://github.com/warehouseman/meteor-mantra-kickstarter/blob/trunk/public/screens/homepage.png)
 
-![screen register](public/screens/register.png)
+![screen register](https://github.com/warehouseman/meteor-mantra-kickstarter/blob/trunk/public/screens/register.png)
 
-![screen login](public/screens/login.png)
+![screen login](https://github.com/warehouseman/meteor-mantra-kickstarter/blob/trunk/public/screens/login.png)
 
-![screen password](public/screens/password.png)
+![screen password](https://github.com/warehouseman/meteor-mantra-kickstarter/blob/trunk/public/screens/password.png)
 
-![screen users-collection](public/screens/users.collection.png)
+![screen users-collection](https://github.com/warehouseman/meteor-mantra-kickstarter/blob/trunk/public/screens/users.collection.png)
 
-![screen users-add](public/screens/users.add.png)
+![screen users-add](https://github.com/warehouseman/meteor-mantra-kickstarter/blob/trunk/public/screens/users.add.png)
 
-![screen colors-collection](public/screens/colors.collection.png)
+![screen colors-collection](https://github.com/warehouseman/meteor-mantra-kickstarter/blob/trunk/public/screens/colors.collection.png)
 
-![screen colors-add](public/screens/colors.add.png)
+![screen colors-add](https://github.com/warehouseman/meteor-mantra-kickstarter/blob/trunk/public/screens/colors.add.png)
 
-![screen colors-single](public/screens/colors.single.png)
+![screen colors-single](https://github.com/warehouseman/meteor-mantra-kickstarter/blob/trunk/public/screens/colors.single.png)
 
 ### Setting Up and Running Tests
 
