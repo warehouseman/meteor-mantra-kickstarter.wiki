@@ -1,3 +1,7 @@
+
+# Deprecated!  Please refer to the steps specified directly in the [README.md](https://github.com/warehouseman/meteor-mantra-kickstarter/blob/trunk/README.md)
+
+
 These are the steps I take to set up Meteor Mantra Kickstarter in a virtual machine running Xubuntu Xenial.
 
 If you are in a disposable virtual machine with a recent fresh Ubuntu installation, you can follow more or less blindly. **Please, do NOT do this in a machine that has stuff you care about!**
